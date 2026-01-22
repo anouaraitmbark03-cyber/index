@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #dccd75;
+  color: #000000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: #dccd75;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #3a2c24;
+}
+
+.navbar button {
+  background: #6b3f2c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 60px;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+}
+
+.hero-images img {
+  width: 220px;
+  margin-left: 20px;
+  border-radius: 12px;
+}
+
+.why {
+  text-align: center;
+  padding: 80px 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  width: 260px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.visit {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 60px;
+}
+
+.visit img {
+  width: 800px;
+  border-radius: 46px;
+}
+
+footer {
+  text-align: left;
+  padding: 20px;
+  background: #c2b986;
+}
